@@ -1,3 +1,4 @@
+// Movie routes for OMDB and TMDB API integration
 import express from 'express';
 import { request } from 'undici';
 import fs from 'fs';

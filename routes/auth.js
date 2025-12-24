@@ -1,3 +1,4 @@
+// Authentication routes for OTP verification
 import express from 'express';
 import { sendOTP } from '../services/emailService.js';
 

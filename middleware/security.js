@@ -1,3 +1,4 @@
+// Security middleware for FilmLedger API
 import rateLimit from 'express-rate-limit';
 
 export const limiter = rateLimit({
@@ -10,7 +11,6 @@ export const validateApiKey = (req, res, next) => {
   const apiKey = process.env.OMDB_API_KEY;
   if (!apiKey || apiKey === 'your_omdb_api_key_here') {
     console.warn('OMDB_API_KEY not configured — movie routes will use sample data fallback.');
-    // allow requests to proceed so frontend can still function with sample data
     req.omdbApiKeyConfigured = false;
     return next();
   }

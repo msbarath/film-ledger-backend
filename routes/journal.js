@@ -1,3 +1,4 @@
+// Journal routes for movie reviews and stats
 import express from 'express';
 
 const router = express.Router();

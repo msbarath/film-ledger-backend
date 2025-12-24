@@ -1,3 +1,4 @@
+// Enhanced movie routes for TMDB trending and top-rated
 import express from 'express';
 import { request } from 'undici';
 

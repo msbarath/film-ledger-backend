@@ -1,3 +1,4 @@
+// WebSocket service for real-time watchlist sync
 import { WebSocketServer } from 'ws';
 
 export const setupWebSocket = (server) => {

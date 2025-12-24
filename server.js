@@ -1,3 +1,4 @@
+// FilmLedger Backend Server
 import express from 'express';
 import cors from 'cors';
 import helmet from 'helmet';
@@ -20,10 +21,10 @@ setupWebSocket(server);
 
 app.use(helmet());
 const allowedOrigins = [
-  'http://localhost:2005',
   'http://localhost:5173',
   'http://127.0.0.1:5173',
   'http://[::1]:5173',
+  'https://film-ledger-frontend.vercel.app',
   process.env.FRONTEND_URL
 ].filter(Boolean);
 app.use(cors({ origin: allowedOrigins, credentials: true }));

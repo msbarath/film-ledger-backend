@@ -9,7 +9,7 @@
     "dev": "nodemon server.js"
   },
   "keywords": ["movie", "watchlist", "api"],
-  "author": "",
+  "author": "FilmLedger Team",
   "license": "ISC",
   "dependencies": {
     "express": "^4.19.2",
